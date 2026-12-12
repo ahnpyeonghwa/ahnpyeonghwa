@@ -2,10 +2,11 @@
 
 
 <div align="center">
-⠀just tell me you <code style="color : #731A06">love</code> me,
   
-and thats all that i <code style="color : #731A06">need</code> to hear.
+![hi](https://i.ibb.co/YFDyK4Dd/Untitled104-20261213010639.png)
   
-![](https://komarev.com/ghpvc/?username=reggression&style=plastic&label=fans&color=ffffff)
+
+  
+![](https://komarev.com/ghpvc/?username=reggression&style=plastic&label=doggies&color=bb182e)
 
 
